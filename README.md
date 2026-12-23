@@ -12,14 +12,6 @@
 - `scripts/build_repository_dataset.py`：从原始目录重建仓库数据结构的脚本。
 - `scripts/verify_repository.py`：复核PDF数量、路径、大小和SHA-256校验值。
 
-## 关键处理规则
-
-1. 总政策库是唯一的PDF正文来源。
-2. PMC最终入选状态以“进行PMC的政策原始文本”目录中的文件内容为准，通过SHA-256校验值匹配。
-3. 原文件名中的“是PMC/否PMC”已从仓库副本及元数据标题中移除，不作为最终分类依据。
-4. PMC入选PDF不重复保存，而是在清单中通过 `pmc_selected=true` 标识。
-5. macOS生成的 `._*` 和 `.DS_Store` 文件不进入仓库。
-6. 原始目录不会被修改，仓库保存的是整理后的副本。
 
 ## 文件命名
 
