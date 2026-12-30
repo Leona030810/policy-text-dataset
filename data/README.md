@@ -35,15 +35,15 @@ The preprocessing workflow produces the following two workbooks. The filenames i
 - `01_segmentation_and_top50_terms.xlsx`：分词结果，以及按文本块覆盖数排序的前 50 个词项。 / Segmented text and the 50 terms ranked highest by text-block coverage.
 - `02_stopword_removed_text.xlsx`：去除停用词后的分词结果。 / Tokenized text after stopword filtering.
 
-两个工作簿对应同一批 3,771 个文本块。请按 `数据块编码` 对齐，而不是按 Excel 行号。停用词过滤后有 3 条记录未保留词项；这不意味着原文为空，也不能据此判断这些记录是否被排除出主题建模。
+两个工作簿对应同一批 3,771 个文本块。请按 `数据块编码` 对齐，而不是按 Excel 行号。停用词过滤后有 3 条记录未保留词项。
 
 Both workbooks correspond to the same 3,771 text blocks. Match records using `数据块编码` (text-block ID), not spreadsheet row numbers. Three records contain no tokens after stopword filtering. This does not mean their source text was empty or that they were excluded from topic modeling.
 
 ## 与最终论文 v4 的对应关系 / Relationship to the Final Manuscript (v4)
 
-最终论文报告 **22 个主题**：3,771 个文本块中，2,735 个归入主题，1,036 个保留为离群文本块。引用主题占比时，请注明分母是全部 3,771 个文本块，还是仅 2,735 个已归类文本块。
+最终论文报告 **22 个主题**：3771 个文本块中，2735 个归入主题，1036 个保留为离群文本块。引用主题占比时，请注明分母是全部 3771 个文本块，还是仅 2735 个已归类文本块。
 
-The final manuscript reports **22 topics**. Of the 3,771 text blocks, 2,735 were assigned to topics and 1,036 were retained as outliers. When reporting topic shares, specify whether the denominator is all 3,771 blocks or only the 2,735 classified blocks.
+The final manuscript reports **22 topics**. Of the 3771 text blocks, 2735 were assigned to topics and 1036 were retained as outliers. When reporting topic shares, specify whether the denominator is all 3,771 blocks or only the 2,735 classified blocks.
 
 复现 BERTopic 时，请区分用于生成语义向量的完整文本 `block_text`，以及用于提取主题关键词的分词文本。复现最终结果还需要使用最终运行所用的词典、停用词表、代码、参数配置和随机种子。
 
